@@ -40,6 +40,7 @@ Mein Vorschlag: _Externes Ereignis_
 **Malte**: Wenn wir die dazugehörigen Transitionen _disable_ und _re-enable_ mit _sperren_ und _entsperren_ übersetzen, dann fände ich es nur konsequent, diesen Zustand auch mit "Gesperrt" zu übersetzen. :)  
 > This state is reached when a Case worker (human) decides the Stage or Task
 > instance should not execute in this instance of the Case.
+
 Der Task ist für die weitere Verarbeitung gesperrt.
 
 # Transitionen
