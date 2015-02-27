@@ -1,6 +1,6 @@
 # Allgemeine Begriffe
 
-**Simon**: Ich wäre dazu eine vernünftige deutsche Begriffswelt zu schaffen, die _semantisch_ und _sprachlich_ konsistent und passend klingt. Das bedeutet für mich, dass man keine wörtliche dict/wahrig/langenscheidt Übersetzung sucht, sondern sich nach Inhalt orientieren sollte. 
+**Simon**: Ich wäre dafür eine vernünftige deutsche Begriffswelt zu schaffen, die _semantisch_ und _sprachlich_ konsistent und passend klingt. Das bedeutet für mich, dass man keine wörtliche dict/wahrig/langenscheidt Übersetzung sucht, sondern sich nach Inhalt orientieren sollte. 
 
 
 ## Exit Criteron
