@@ -5,13 +5,6 @@
 **Bernd**: Grundsatz-Zustimmung :-)
 
 
-## Exit Criteron
-Übersetzung: *Abbruchbedingung*
-
-**Bernd**: Ist es wirklich "Abbruch" oder nicht eher "aAustrittsbedingung"? Klingt aber doof.
-
-**Malte**: Sehr gute Frage :) Durch das Exit Criterion geht eine Task/Stage in den Zusand _Terminated_ über, deswegen finde ich _Abbruch_ passender.
-
 ## On part
 Übersetzung: *Wachereignis*
 
@@ -21,6 +14,8 @@
 Sobald das im Wenn-Teil beschriebene Ereignis eintritt und die im Falls-Teil beschriebene Bedingung logisch wahr ist, dann ist der Wächter erfüllt.
 
 **Simon**: Mein Vorschlag wäre: _Auslöser_, _auslöserndes Ereignis_ oder _internes Ereignis_. Macht sich im Satz auch nicht verkehrt, wenn man über einen Wächter spricht, der auf einen Auslöser/Ereignis reagiert, falls eine Bedingung erfüllt ist. (_internes_ wäre konsistent zum _externen Ereignis_, welches Event Listener ist). 
+
+**Bernd**: _Auslöser_ und _Bedigung_ eines Wächters. Finde ich sprachlich rund - aber den "Part" wegzulassen auch gewagt
 
 ## If part
 Übersetzung: _Wachbedingung_
@@ -40,6 +35,8 @@ Sobald das im Wenn-Teil beschriebene Ereignis eintritt und die im Falls-Teil bes
 Mein Vorschlag: _Externes Ereignis_
 
 **Simon**: +1 für Maltes Vorschlag (_Externes Ereignis_)
+
+**Bernd**: Ich finde das nicht optimal - da der Listener auf ein Ereignis REAGIERT, und kein Ereignis ist. 
 
 ## Stage
 
@@ -75,3 +72,14 @@ Der Task ist für die weitere Verarbeitung gesperrt.
 
 **Simon**: Auch hier würde ich nicht wörtlich übersetzen. Das bezieht sich immer auf die Schachtelung. Bei BPMN sprechen wir bei "Kindern" über Sub-Prozesse. Das könnte ich mir in CMMN auch vorstellen. Diese Wort brauchen wir auch, wenn wir darüber sprechen wann eine Phase abgeschlossen ist - wenn alle Sub-Aufgaben... Man könnte es aber auch tatsächlich im Sinne von _enthaltenen_ Aufgaben übersetzen. Dann wäre der Parent _Kontainer_ oder _Behalter_. Das hört sich etwas ungewöhnt an, aber _Behälter gesperrt_ oder _Behälter pausiert_ wäre für mich tatsächlich diskussionswürdig. Was denkt ihr?
 
+
+
+
+# Erledigt
+
+## Exit Criteron
+Übersetzung: *Abbruchbedingung*
+
+**Bernd**: Ist es wirklich "Abbruch" oder nicht eher "aAustrittsbedingung"? Klingt aber doof.
+
+**Malte**: Sehr gute Frage :) Durch das Exit Criterion geht eine Task/Stage in den Zusand _Terminated_ über, deswegen finde ich _Abbruch_ passender.
