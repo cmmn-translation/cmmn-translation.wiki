@@ -2,6 +2,8 @@
 
 **Simon**: Ich wäre dafür eine vernünftige deutsche Begriffswelt zu schaffen, die _semantisch_ und _sprachlich_ konsistent und passend klingt. Das bedeutet für mich, dass man keine wörtliche dict/wahrig/langenscheidt Übersetzung sucht, sondern sich nach Inhalt orientieren sollte. 
 
+**Bernd**: Grundsatz-Zustimmung :-)
+
 
 ## Exit Criteron
 Übersetzung: *Abbruchbedingung*
@@ -38,6 +40,10 @@ Sobald das im Wenn-Teil beschriebene Ereignis eintritt und die im Falls-Teil bes
 Mein Vorschlag: _Externes Ereignis_
 
 **Simon**: +1 für Maltes Vorschlag (_Externes Ereignis_)
+
+## Stage
+
+**Bernd**: Ich finde Phase nicht gut, das suggeriert dass es nacheinander passiert und man nicht in 2 Phasen gleichzeitig sein kann. Ich könnte mir _Stadium_ oder _Abschnitt_ besser vorstellen. Ganz happy bin ich damit aber auch nicht.
 
 # Zustände
 
